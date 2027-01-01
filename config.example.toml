@@ -1,0 +1,39 @@
+[hotkey]
+keys = ["D", "F"]
+chord_window_ms = 50
+typing_cooldown_ms = 0
+stop_on = "any_key_up"     # "any_key_up" | "both_keys_up"
+cancel_key = "Escape"
+
+[audio]
+device = "default"
+chimes_enabled = true
+
+[models]
+default_pack = "en-ru-uk"
+default_language = "en"
+active_packs = ["en-ru-uk"]
+auto_detect_language = false
+threads = 4
+
+[post_process]
+strip_fillers = false
+filler_words = ["um", "uh", "er", "ah"]
+append_trailing_space = false
+
+[post_process.replacements]
+# "my email" = "user@example.com"
+# "mithi" = "Mithi"
+
+[injection]
+clipboard_restore_delay_ms = 180
+
+[overlay]
+enabled = true
+position = "bottom_center" # "bottom_center" | "top_center"
+show_partial_text = true
+max_partial_chars = 72
+
+[history]
+enabled = true
+max_entries = 500
